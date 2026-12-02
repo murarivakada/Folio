@@ -1,0 +1,6 @@
+# Require an explicitly selected disposable test database. Never fall back to the app database.
+spring:
+  datasource:
+    url: ${TEST_DB_URL}
+    username: ${TEST_DB_USERNAME}
+    password: ${TEST_DB_PASSWORD}
